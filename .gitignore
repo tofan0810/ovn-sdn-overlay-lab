@@ -1,0 +1,22 @@
+# Word temporary lock files & editable source docs
+~$*.docx
+*.docx
+
+# Original assignment prompt (excluded from public repo)
+Project Building an SDN Overlay with OVN.md
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# VM images & logs (if ever placed here)
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.ova
+*.ovf
+*.log
